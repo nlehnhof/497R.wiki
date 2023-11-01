@@ -73,3 +73,53 @@ This method offers the advantage of being more simple than the method of solving
 In this method of solving the equation, there are 2 conditions:
 a. Each of the fundamental dimensions must appear in at least one of the m variables
 b. It must not be possible to form a dimensionless group from one of the variables within a recurring set. A recurring set is a group of variables forming a dimensionless group.
+
+Reynolds Number: Re is used to determine whether the fluid flow is laminar or turbulent. It is one of the main controlling parameters in all viscous flows where a numerical model is selected according to a pre-calculated Re. If Re is between 0 and 2000, then the flow of liquid is laminar. If Re is between 2000 and 3000, the flow of liquid is unstable and changing from streamline to turbulent flow. If Re is above 3000, the flow of liquid is turbulent.
+
+Mass Balance Equation: (𝜕𝜌/𝜕𝑡) + ∇ * (𝜌𝑉) = 0
+
+For an incompressible flow the substantial derivative of density is zero,
+thus the mass balance equation simplifies for an incompressible flow
+to: ∇ · 𝑉 = 0 
+
+Circulation: roughly speaking, circulation measures the rotation of the flow. Circulation is defined from a contour integral.
+Γ = ∮ 𝑉 · 𝑑𝑙 = ∫𝑆 (∇ × 𝑉) · 𝑑𝐴
+The integral on the left is a contour integral, and the one on the right is
+a transformed version using Stoke’s theorem.
+
+Vorticity: 𝜔 = ∇ × (V)(as a vector)
+We call a flow field irrotational if vorticity = 0.
+
+𝜕2𝜙/𝜕𝑥2 + 𝜕2𝜙/𝜕𝑦2 + 𝜕2𝜙/𝜕𝑧2 = 0 (Laplace's equation in Cartesian coordinates: applicable if the flow is both irrotational and incompressible.
+
+The governing equation for potential flow is Laplace’s equation: ∇2𝜙 = 0; it is generally useful even up to low transonic Mach numbers.
+
+The main usefulness of introducing the stream function is to note
+that both the potential and stream functions satisfy the Cauchy Riemann
+equations (used frequently in complex analysis):
+𝜕𝜙/𝜕𝑥 = 𝜕𝜓/𝜕𝑦
+𝜕𝜙/𝜕𝑦 = −𝜕𝜓/𝜕𝑥
+This means that potential lines and streamlines are orthogonal:
+∇𝜙 · ∇𝜓 = 𝜕𝜙/𝜕𝑥 * 𝜕𝜓/𝜕𝑥 + 𝜕𝜙/𝜕𝑦 * 𝜕𝜓/𝜕𝑦 = 𝜕𝜙/𝜕𝑥 (−𝜕𝜙/𝜕𝑦) + 𝜕𝜙/𝜕𝑦 * 𝜕𝜙/𝜕𝑥 = 0 
+
+The Kutta-Joukowsi theorem relates circulation to the force generated, which by definition is lift (perpendicular). As a corollary this
+equation predicts that the drag is zero for 2D incompressible, inviscid
+flow (D’Alembert’s paradox).
+⇀𝐿 = 𝜌∞ * ⇀𝑉 * ⇀Γ
+
+<img width="484" alt="image" src="https://github.com/nlehnhof/497R/assets/149182598/60c99655-ef90-40fc-b0a7-7285879ef3fa">
+
+Bernoulli equation:
+𝑝 + 0.5𝜌𝑉^2 = constant
+
+The large number of assumptions/limitations required to use the equation should be kept in mind:
+applies only along a streamline, flow must be steady, inviscid, and
+incompressible, and there cannot be any work or heat transfer along
+the streamline.
+
+The main reason to bring it up at this point, is that for an irrotational
+flow Bernoulli’s equation applies not just along a streamline, but can
+apply between any two points in the flow (assuming no work or heat
+transfer). Equating between any two arbitrary points greatly extends
+the utility of the equation.
+
